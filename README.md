@@ -169,4 +169,11 @@ app/src/main/
 
 ## 许可证
 
-待定。
+代码采用 [GPL-3.0](LICENSE) 许可证。
+
+## 数据说明
+
+以下数据文件不在 GPL-3.0 覆盖范围内，版权归原发布方：
+
+- `shanghai_metro.json` / `suzhou_metro.json`：整理自上海地铁官方线路图与 sz-mtr.com
+- `city_map.json` / `station_index.json`：整理自公开的交通联合备案信息
