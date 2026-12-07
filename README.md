@@ -177,3 +177,18 @@ app/src/main/
 
 - `shanghai_metro.json` / `suzhou_metro.json`：整理自上海地铁官方线路图与 sz-mtr.com
 - `city_map.json` / `station_index.json`：整理自公开的交通联合备案信息
+
+---
+
+## 作者
+
+**仁词（@Renci_Official）**
+
+- GitHub：[@DemonRenci](https://github.com/DemonRenci)
+- 博客：https://blog.renciofficial.top
+- X：https://x.com/Renci_Official
+- Telegram：https://t.me/Renci_Official
+
+---
+
+Copyright (C) 2026 Renci_Official
